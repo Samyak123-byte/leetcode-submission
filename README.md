@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0005-longest-palindromic-substring) |
+| [3110-score-of-a-string](https://github.com/Samyak123-byte/leetcode-submission/tree/master/3110-score-of-a-string) |
 ## Dynamic Programming
 |  |
 | ------- |
