@@ -17,4 +17,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0005-longest-palindromic-substring) |
+## Math
+|  |
+| ------- |
+| [0367-valid-perfect-square](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0367-valid-perfect-square) |
+## Binary Search
+|  |
+| ------- |
+| [0367-valid-perfect-square](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0367-valid-perfect-square) |
 <!---LeetCode Topics End-->
