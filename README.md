@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0005-longest-palindromic-substring) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0350-intersection-of-two-arrays-ii) |
 ## String
 |  |
 | ------- |
@@ -25,5 +26,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0367-valid-perfect-square) |
+## Array
+|  |
+| ------- |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0350-intersection-of-two-arrays-ii) |
+## Hash Table
+|  |
+| ------- |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0350-intersection-of-two-arrays-ii) |
+## Sorting
+|  |
+| ------- |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0350-intersection-of-two-arrays-ii) |
 <!---LeetCode Topics End-->
