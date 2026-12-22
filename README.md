@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0367-valid-perfect-square](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0367-valid-perfect-square) |
+| [1512-number-of-good-pairs](https://github.com/Samyak123-byte/leetcode-submission/tree/master/1512-number-of-good-pairs) |
 ## Binary Search
 |  |
 | ------- |
@@ -32,12 +33,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0350-intersection-of-two-arrays-ii) |
+| [1512-number-of-good-pairs](https://github.com/Samyak123-byte/leetcode-submission/tree/master/1512-number-of-good-pairs) |
 ## Hash Table
 |  |
 | ------- |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0350-intersection-of-two-arrays-ii) |
+| [1512-number-of-good-pairs](https://github.com/Samyak123-byte/leetcode-submission/tree/master/1512-number-of-good-pairs) |
 ## Sorting
 |  |
 | ------- |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0350-intersection-of-two-arrays-ii) |
+## Counting
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/Samyak123-byte/leetcode-submission/tree/master/1512-number-of-good-pairs) |
 <!---LeetCode Topics End-->
