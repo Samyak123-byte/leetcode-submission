@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0002-add-two-numbers) |
 | [0367-valid-perfect-square](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0367-valid-perfect-square) |
 | [1512-number-of-good-pairs](https://github.com/Samyak123-byte/leetcode-submission/tree/master/1512-number-of-good-pairs) |
+| [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Samyak123-byte/leetcode-submission/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 ## Binary Search
 |  |
 | ------- |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1512-number-of-good-pairs](https://github.com/Samyak123-byte/leetcode-submission/tree/master/1512-number-of-good-pairs) |
+| [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Samyak123-byte/leetcode-submission/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 ## Hash Table
 |  |
 | ------- |
