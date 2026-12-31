@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0162-find-peak-element](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0367-valid-perfect-square) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0073-set-matrix-zeroes) |
+| [0162-find-peak-element](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0560-subarray-sum-equals-k) |
