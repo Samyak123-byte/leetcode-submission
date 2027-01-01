@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Samyak123-byte/leetcode-submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/Samyak123-byte/leetcode-submission/tree/master/1512-number-of-good-pairs) |
 | [2367-number-of-arithmetic-triplets](https://github.com/Samyak123-byte/leetcode-submission/tree/master/2367-number-of-arithmetic-triplets) |
+| [3162-find-the-number-of-good-pairs-i](https://github.com/Samyak123-byte/leetcode-submission/tree/master/3162-find-the-number-of-good-pairs-i) |
 | [3467-transform-array-by-parity](https://github.com/Samyak123-byte/leetcode-submission/tree/master/3467-transform-array-by-parity) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Samyak123-byte/leetcode-submission/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Samyak123-byte/leetcode-submission/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Samyak123-byte/leetcode-submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/Samyak123-byte/leetcode-submission/tree/master/1512-number-of-good-pairs) |
 | [2367-number-of-arithmetic-triplets](https://github.com/Samyak123-byte/leetcode-submission/tree/master/2367-number-of-arithmetic-triplets) |
+| [3162-find-the-number-of-good-pairs-i](https://github.com/Samyak123-byte/leetcode-submission/tree/master/3162-find-the-number-of-good-pairs-i) |
 ## Sorting
 |  |
 | ------- |
