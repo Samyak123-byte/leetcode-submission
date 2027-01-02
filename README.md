@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/Samyak123-byte/leetcode-submission/tree/master/1512-number-of-good-pairs) |
 | [2367-number-of-arithmetic-triplets](https://github.com/Samyak123-byte/leetcode-submission/tree/master/2367-number-of-arithmetic-triplets) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Samyak123-byte/leetcode-submission/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
+| [2798-number-of-employees-who-met-the-target](https://github.com/Samyak123-byte/leetcode-submission/tree/master/2798-number-of-employees-who-met-the-target) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/Samyak123-byte/leetcode-submission/tree/master/3162-find-the-number-of-good-pairs-i) |
 | [3467-transform-array-by-parity](https://github.com/Samyak123-byte/leetcode-submission/tree/master/3467-transform-array-by-parity) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Samyak123-byte/leetcode-submission/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
