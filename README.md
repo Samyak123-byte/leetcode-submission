@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0005-longest-palindromic-substring) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/Samyak123-byte/leetcode-submission/tree/master/1684-count-the-number-of-consistent-strings) |
 | [3110-score-of-a-string](https://github.com/Samyak123-byte/leetcode-submission/tree/master/3110-score-of-a-string) |
 ## Dynamic Programming
 |  |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Samyak123-byte/leetcode-submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/Samyak123-byte/leetcode-submission/tree/master/1512-number-of-good-pairs) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/Samyak123-byte/leetcode-submission/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2367-number-of-arithmetic-triplets](https://github.com/Samyak123-byte/leetcode-submission/tree/master/2367-number-of-arithmetic-triplets) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Samyak123-byte/leetcode-submission/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/Samyak123-byte/leetcode-submission/tree/master/2798-number-of-employees-who-met-the-target) |
@@ -75,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/Samyak123-byte/leetcode-submission/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Samyak123-byte/leetcode-submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/Samyak123-byte/leetcode-submission/tree/master/1512-number-of-good-pairs) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/Samyak123-byte/leetcode-submission/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2367-number-of-arithmetic-triplets](https://github.com/Samyak123-byte/leetcode-submission/tree/master/2367-number-of-arithmetic-triplets) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/Samyak123-byte/leetcode-submission/tree/master/3162-find-the-number-of-good-pairs-i) |
 ## Sorting
@@ -88,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/Samyak123-byte/leetcode-submission/tree/master/1512-number-of-good-pairs) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/Samyak123-byte/leetcode-submission/tree/master/1684-count-the-number-of-consistent-strings) |
 | [3467-transform-array-by-parity](https://github.com/Samyak123-byte/leetcode-submission/tree/master/3467-transform-array-by-parity) |
 ## Prefix Sum
 |  |
@@ -151,4 +155,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2367-number-of-arithmetic-triplets](https://github.com/Samyak123-byte/leetcode-submission/tree/master/2367-number-of-arithmetic-triplets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1684-count-the-number-of-consistent-strings](https://github.com/Samyak123-byte/leetcode-submission/tree/master/1684-count-the-number-of-consistent-strings) |
 <!---LeetCode Topics End-->
